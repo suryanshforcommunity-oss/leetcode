@@ -169,4 +169,8 @@ Leet code problems i solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/suryanshforcommunity-oss/leetcode/tree/main/0069-sqrtx/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/suryanshforcommunity-oss/leetcode/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
